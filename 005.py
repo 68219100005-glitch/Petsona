@@ -38,15 +38,15 @@ st.divider()
 st.subheader("🐶 สัตว์เลี้ยงที่เรามีให้แนะนำ")
 col1, col2, col3 = st.columns(3)
 with col1:
-   st.info("🐶 สุนัข")
+    st.info("🐶 สุนัข")
     st.write("ซื่อสัตย์ ขี้เล่น และเป็นเพื่อนที่ดี")
 
 with col2:
-  st.info("🐱 แมว")
+    st.info("🐱 แมว")
     st.write("รักอิสระ น่ารัก และขี้อ้อน")
 
 with col3:
-  st.info("🐰 กระต่าย")
+    st.info("🐰 กระต่าย")
     st.write("อ่อนโยน น่ารัก และขี้สงบ")
 
 st.divider()
